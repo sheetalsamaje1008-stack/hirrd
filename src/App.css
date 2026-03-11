@@ -1,0 +1,30 @@
+.grid-background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(255,255,255,0.1) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(255,255,255,0.1) 1px,
+      transparent 1px
+    );
+
+  background-size: 50px 50px;
+}
+
+/* radial fade layer */
+.grid-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    radial-gradient(circle, transparent, rgba(2,6,23,0.9));
+}
